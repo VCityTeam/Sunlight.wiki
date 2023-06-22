@@ -55,11 +55,11 @@ MUSEE_BEAUX_ARTS_43
 Sunlight datas folder hierarchy : 
 ```
 Specified Datas Directory
-├── _BATI                                        # Contains cityGML _Buildings_
+├── _BATI                                        # Contains cityGML Buildings
 |    ├── LYON_3EME_BATI_2018.gml                 # Building example
 |    ├── LYON_3EME_BATI_2018_Building_AABB.gml   # Building AABB
 |
-├── _MNT                                         # Contains cityGML _Ground_ / _Mount_
+├── _MNT                                         # Contains cityGML Ground / Mount
 |    ├── LYON_3EME_TIN_2018.gml                  # Ground example
 |
 ├── _BATI_AABB.dat                               # Layer AABB for building layer
