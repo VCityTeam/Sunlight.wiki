@@ -35,16 +35,34 @@ MUSEE_BEAUX_ARTS_43
 210.853302
 ```
 
+## How to create a Bounding Box file
+
+
+### Layer AABB
+
+### Building AABB
+After setting the correct datas directory, execute the code below : 
+```cp
+#include <string>
+
+#include <parsers/AABBParser.h>
+
+int main()
+{
+   // Directory containing all datas for testing purpose (gml, bounding box, 3DUSE output..)
+   const std::string datasDirectory(".\\datas\\");
+
+   BuildBuildingAABBs(datasDirectory);
+}
+```
+
+If the code was successful, for each gml file encounter, it will create a Building AABB file in the same folder.
 
 ## Personal notes
-Minimal code to build layer
-Result
-Where to place it
 
 Minimal code to build building
 Result
 Where to place it
- (*_Building_AABB.dat)
 
 
 ## Glossary
