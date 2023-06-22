@@ -37,6 +37,17 @@ MUSEE_BEAUX_ARTS_43
 
 ## How to create a Bounding Box file
 
+### Follow the supported folder hierarchy
+It's the only folder hierarchy supported by Sunlight, it's a relic of 3DUSE Plugin. You have to follow this standard, otherwise, your cityGML files will be ignored.
+
+```
+Specified Datas Directory
+├── _BATI                          # Contains cityGML _Buildings_
+|    ├── LYON_3EME_BATI_2018.gml   # Building example
+|
+├── _MNT                          # Contains cityGML _Ground_ / _Mount_
+|    ├── LYON_3EME_TIN_2018.gml   # Ground example
+```
 
 ### Layer AABB
 
@@ -59,6 +70,7 @@ int main()
 If the code was successful, for each gml file encounter, it will create a Building AABB file in the same folder.
 
 ## Personal notes
+datas directory = root directory
 
 Minimal code to build building
 Result
