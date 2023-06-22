@@ -105,5 +105,5 @@ int main()
 If the code was successful, for each gml file encounter, it will create a Building AABB file in the same folder.
 
 ## Glossary
-AABB : Axis Aligned Bounding Box
+AABB : Axis Aligned Bounding Box  
 Layer : Type of surface (Building, Mount...)
