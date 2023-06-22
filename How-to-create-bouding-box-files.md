@@ -106,3 +106,4 @@ If the code was successful, for each gml file encounter, it will create a Buildi
 
 ## Glossary
 AABB : Axis Aligned Bounding Box
+Layer : Type of surface (Building, Mount...)
