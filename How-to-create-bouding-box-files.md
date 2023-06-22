@@ -1,5 +1,6 @@
 # How to create bounding box files
 
+
 ## Introduction
 Bounding box files (.dat) are custom files made specially for [3DUSE](https://github.com/VCityTeam/3DUSE), it's not a standard. Our program (Sunlight) uses these bounding box to optimize his render time.
 
@@ -35,23 +36,45 @@ MUSEE_BEAUX_ARTS_43
 210.853302
 ```
 
+
 ## How to create a Bounding Box file
 
 ### Follow the supported folder hierarchy
-It's the only folder hierarchy supported by Sunlight, it's a relic of 3DUSE Plugin. You have to follow this standard, otherwise, your cityGML files will be ignored.
-
+Sunlight datas folder hierarchy : 
 ```
 Specified Datas Directory
-├── _BATI                          # Contains cityGML _Buildings_
-|    ├── LYON_3EME_BATI_2018.gml   # Building example
+├── _BATI                                        # Contains cityGML _Buildings_
+|    ├── LYON_3EME_BATI_2018.gml                 # Building example
+|    ├── LYON_3EME_BATI_2018_Building_AABB.gml   # Building AABB
 |
-├── _MNT                          # Contains cityGML _Ground_ / _Mount_
-|    ├── LYON_3EME_TIN_2018.gml   # Ground example
+├── _MNT                                         # Contains cityGML _Ground_ / _Mount_
+|    ├── LYON_3EME_TIN_2018.gml                  # Ground example
+|
+├── _BATI_AABB.dat                               # Layer AABB for building layer
+├── _MNT_AABB.dat                                # Layer AABB for mount layer
 ```
+It's the only folder hierarchy supported by Sunlight, it's a relic of 3DUSE Plugin. You have to follow this standard, otherwise, your cityGML files will be ignored.
 
-### Layer AABB
+### Create a Layer AABB File
 
-### Building AABB
+After setting the correct datas directory, execute the code below : 
+```cp
+#include <string>
+
+#include <parsers/AABBParser.h>
+
+int main()
+{
+   // Directory containing all datas for testing purpose (gml, bounding box, 3DUSE output..)
+   const std::string datasDirectory(".\\datas\\");
+
+   BuildLayersAABBs(datasDirectory);
+}
+```
+If the code was successful, for each layer type, you will found a Layer AABB file in your datas directory (e.g "_BATI_AABB.dat").
+
+### Create a Building AABB File
+
 After setting the correct datas directory, execute the code below : 
 ```cp
 #include <string>
@@ -68,14 +91,6 @@ int main()
 ```
 
 If the code was successful, for each gml file encounter, it will create a Building AABB file in the same folder.
-
-## Personal notes
-datas directory = root directory
-
-Minimal code to build building
-Result
-Where to place it
-
 
 ## Glossary
 AABB : Axis Aligned Bounding Box
