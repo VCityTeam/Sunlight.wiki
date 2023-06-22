@@ -1,0 +1,51 @@
+# How to create bounding box files
+
+## Introduction
+Bounding box files (.dat) are custom files made specially for [3DUSE](https://github.com/VCityTeam/3DUSE), it's not a standard. Our program (Sunlight) uses these bounding box to optimize his render time.
+
+
+## Bounding Box Types
+They are two types of bounding box : Layer AABB and Building AABB. We use naming conventions to differenciate them.
+Even if we support ground, we do not create or use bounding box, because it's already contains one large objet.
+
+### Layer AABB
+Layer AABB is a bounding box of a layer or a type of surface (e.g Building, Ground...). The naming convention is "_BAT_AABB.dat" or "_MNT_AABB.dat".
+
+### Building AABB
+**Building AABB** is a list of bounding box of all buildings in a cityGML file. The naming convention is "Your_CityGML_Name_Building_AABB.dat".
+
+A Building AABB file contains the number of building, then a list of building with their names and bounding box coordinates.
+
+Here a small part of _"Lyon 1er arrondissement 2018"_ bounding box : 
+```
+47
+OPERA_LYON_45
+1842810.000000
+5175815.500000
+170.786972
+1842869.750000
+5175863.500000
+209.217361
+MUSEE_BEAUX_ARTS_43
+1842555.500000
+5175645.000000
+168.679657
+1842663.750000
+5175774.000000
+210.853302
+```
+
+
+## Personal notes
+Minimal code to build layer
+Result
+Where to place it
+
+Minimal code to build building
+Result
+Where to place it
+ (*_Building_AABB.dat)
+
+
+## Glossary
+AABB : Axis Aligned Bounding Box
