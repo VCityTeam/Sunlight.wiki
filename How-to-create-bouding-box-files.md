@@ -12,6 +12,8 @@ Even if we support ground, we do not create or use bounding box, because it's al
 ### Layer AABB
 Layer AABB is a bounding box of a layer or a type of surface (e.g Building, Ground...). The naming convention is "_BAT_AABB.dat" or "_MNT_AABB.dat".
 
+A Layer AABB file contains the number of tiles, then a list of tiles with their names and bounding box coordinates.
+
 Here a example of mount Layer AABB : 
 ```
 16
