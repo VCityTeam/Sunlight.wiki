@@ -14,7 +14,6 @@ Layer AABB is a bounding box of a layer or a type of surface (e.g Building, Grou
 
 Here a example of mount Layer AABB : 
 ```
-1
 16
 _BATI/3682_10350/3682_10350_BATI.gml
 340282346638528859811704183484516925440.000000
