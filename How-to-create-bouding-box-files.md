@@ -105,7 +105,7 @@ After setting the correct datas directory, execute the code below :
 int main()
 {
    // Directory containing all datas for testing purpose (gml, bounding box, 3DUSE output..)
-   const std::string datasDirectory(".\\datas\\");
+   const std::string datasDirectory(".\\datas\\_BATI\\");
 
    BuildBuildingAABBs(datasDirectory);
 }
