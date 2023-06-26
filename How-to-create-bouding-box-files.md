@@ -92,7 +92,7 @@ int main()
    // Directory containing all datas for testing purpose (gml, bounding box, 3DUSE output..)
    const std::string datasDirectory(".\\datas\\");
 
-   BuildLayersAABBs(datasDirectory);
+   buildLayersAABBs(datasDirectory);
 }
 ```
 If the code was successful, for each layer type, you will found a Layer AABB file in your datas directory (e.g "_BATI_AABB.dat").
@@ -110,7 +110,7 @@ int main()
    // Directory containing all datas for testing purpose (gml, bounding box, 3DUSE output..)
    const std::string datasDirectory(".\\datas\\_BATI\\");
 
-   BuildBuildingAABBs(datasDirectory);
+   buildBuildingAABBsInDirectory(datasDirectory);
 }
 ```
 
