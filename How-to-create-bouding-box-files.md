@@ -66,11 +66,13 @@ Sunlight datas folder hierarchy :
 ```
 Specified Datas Directory
 ├── _BATI                                        # Contains cityGML Buildings
-|    ├── LYON_3EME_BATI_2018.gml                 # Building example
-|    ├── LYON_3EME_BATI_2018_Building_AABB.gml   # Building AABB
+|    ├── 3686_10345                              # Tile folder
+|        ├── 3686_10345.gml                      # Building example
+|        ├── 3686_10345_Building_AABB.gml        # Building AABB
 |
 ├── _MNT                                         # Contains cityGML Ground / Mount
-|    ├── LYON_3EME_TIN_2018.gml                  # Ground example
+|    ├── 3686_10345                              # Tile folder
+|        ├── 3686_10345.gml                      # Ground example
 |
 ├── _BATI_AABB.dat                               # Layer AABB for building layer
 ├── _MNT_AABB.dat                                # Layer AABB for mount layer
