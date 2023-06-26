@@ -1,9 +1,10 @@
 # How to create bounding box files
 
-
 ## Introduction
 Bounding box files (.dat) are custom files specially made for [3DUSE](https://github.com/VCityTeam/3DUSE), it's not a standard. Our program (Sunlight) uses these bounding box to optimize his render time.
 
+## Prerequisites
+You need to create Tiles for 3DUSE (and not 3DTiles), [here](https://github.com/VCityTeam/3DUSE/tree/master/doc) is an explaining on how to make one.
 
 ## Bounding Box Types
 They are two types of bounding box : Layer AABB and Building AABB. We use naming conventions to differentiate them.
