@@ -1,17 +1,17 @@
 # Roadmap
 ## Version 0.1 (30/06/2023) - Isoler le plugin vers Sunlight
-  - Extraire le code minimal pour faire tourner Sunlight (3DUSE, libcityGML, openGL...).
+  - Extraire le code minimal pour faire tourner `Sunlight` (3DUSE, libcityGML, openGL...).
     - Sauvegarder dans un nouveau [repository](https://github.com/VCityTeam/Sunlight).
   - Refactoring du projet.
     - Supprimer tout usage des classes de la librairie Qt (QDir, Qstring...).
     - Convertion des classes mathematiques (vector, quaternion...) en [glm](https://github.com/g-truc/glm).
-    - Usage d'une librairie de [log](https://github.com/gabime/spdlog)(au lieu de code ad-hoc).
+    - Usage d'une librairie de [log](https://github.com/gabime/spdlog) (au lieu de code ad-hoc).
   - Vérifier que les résultats d'ensoleillement calculés de Sunlight sont identiques à ceux calculés avec 3DUSE.
   - Design notes du pipeline cible de production.
   - Benchmark des performances.
 
 ## Version 0.2 (14/07/2023) - Ajout du parser 3DTiles dans pySunlight
-  - Fixer l'API de Sunlight et la wrapper en Python dans pySunlight.
+  - Fixer l'API de Sunlight et la wrapper en Python dans `pySunlight`.
   - Demander d'effectuer des calculs de Sunlight depuis pySunlight.
   - Parser des 3DTiles à l'aide de pySunlight afin d'obtenir une liste de triangles.
   - Simplifier la structure de fichier d'entrée du coeur de calcul de Sunlight.
@@ -30,7 +30,7 @@
   - Ajout du triangle occultant dans le résultat.
   - Déploiement de la brique pySunlight.
     - Portage du build de Sunlight en CMake.
-    - Dockerisation `pySunlight` (le conteneur PySunlight ET le docker-compose
+    - Dockerisation pySunlight (le conteneur pySunlight ET le docker-compose
     pour son usage).
 
 ## Version 0.4 (11/08/2023) - Afficher les résultats dans Ud-Viz
