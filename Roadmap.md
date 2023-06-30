@@ -47,7 +47,7 @@
     - Saisie des paramètres : 3DTiles, date de début, date de fin, fichiers 
     du chemin du Soleil selon la date
     - Formatage des entrées ([argparse](https://docs.python.org/3/library/argparse.html))
-  - Usage de PySunlight dans un contexte docker (difficulté: comment passer
+  - Usage de pySunlight dans un contexte docker (difficulté: comment passer
     des arguments de CLI a un runtime docker-compose).
   - Documentation utilisateur
 
