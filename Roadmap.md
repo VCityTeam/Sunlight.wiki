@@ -1,5 +1,4 @@
-# Roadmap
-## Version 0.1 (30/06/2023) - Isoler le plugin vers Sunlight
+# Version 0.1 (30/06/2023) - Isoler le plugin vers Sunlight
   - Extraire le code minimal pour faire tourner `Sunlight` (3DUSE, libcityGML, openGL...).
     - Sauvegarder dans un nouveau [repository](https://github.com/VCityTeam/Sunlight).
   - Refactoring du projet.
@@ -10,7 +9,7 @@
   - Design notes du pipeline cible de production.
   - Benchmark des performances.
 
-## Version 0.2 (14/07/2023) - Ajout du parser 3DTiles dans pySunlight
+# Version 0.2 (14/07/2023) - Ajout du parser 3DTiles dans pySunlight
   - Fixer l'API de Sunlight et la wrapper en Python dans `pySunlight`.
   - Demander d'effectuer des calculs de Sunlight depuis pySunlight.
   - Parser des 3DTiles à l'aide de pySunlight afin d'obtenir une liste de triangles.
@@ -21,7 +20,7 @@
   - Supprimer le code du parser libcityGML de Sunlight.
   - Benchmark des performances.
 
-## Version 0.3 (28/07/2023) - Exporter les résultats de Sunlight par pySunlight
+# Version 0.3 (28/07/2023) - Exporter les résultats de Sunlight par pySunlight
   - Gestion des résultats de Sunlight
     - Collecter les résultats de Sunlight dans pySunlight pour un time stamp donné.
     - Supprimer le code d'écriture des fichiers de résultats de Sunlight.
@@ -33,7 +32,7 @@
     - Dockerisation pySunlight (le conteneur pySunlight ET le docker-compose
     pour son usage).
 
-## Version 0.4 (11/08/2023) - Afficher les résultats dans Ud-Viz
+# Version 0.4 (11/08/2023) - Afficher les résultats dans Ud-Viz
   - Chargement d'un 3DTiles Sunlight produit par pySunlight.
   - Affichage des géométries des batiments (format 3DTiles) coloré par
     les résultat de Sunlight (à partir d'une date)
@@ -43,7 +42,7 @@
   - Création des aggrégats par bâtiment par jour et par heure.
   - UI de sélection des dates de début et de fin.
 
-## Version 0.5 (18/08/2023) - Lancer un précalcul de pySunlight
+# Version 0.5 (18/08/2023) - Lancer un précalcul de pySunlight
   - Création de la requête utilisateur (CLI)
     - Saisie des paramètres : 3DTiles, date de début, date de fin, fichiers 
     du chemin du Soleil selon la date
@@ -52,7 +51,7 @@
     des arguments de CLI a un runtime docker-compose).
   - Documentation utilisateur
 
-## Version 0.6 (25/08/2023) - Polissage et Performances
+# Version 0.6 (25/08/2023) - Polissage et Performances
   - Optimisation de Sunlight (librairies de raytracing...)
   - Corrections de bugs
   - Validation et retouches documentations (Développeur + Utilisateur)
