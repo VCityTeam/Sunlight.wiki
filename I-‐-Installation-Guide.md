@@ -10,6 +10,10 @@ We are using C++ 20 because we are using latest functionalities ([optional](http
 - OpenGL
 - Glu
 
+### External Sources Policies
+In CMake, we will [fetch](https://cmake.org/cmake/help/latest/module/FetchContent.html) all externals libraries to avoid external sources in VCity repository. For more information on how include the fetch content, click [here](https://stackoverflow.com/questions/63311116/how-to-find-the-source-directory-of-package-downloaded-via-fetchcontent).  
+⚠️ Fetching an external content will always populate the build directory following the standard of a lower-case name. For instance, the package LibXml2 will have a macro libxml2_SOURCE_DIR and a directory libxml2-src directory.
+
 More information [here](https://github.com/VCityTeam/Sunlight/issues/5).
 
 ## Linux
