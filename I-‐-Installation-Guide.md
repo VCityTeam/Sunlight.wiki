@@ -1,4 +1,16 @@
 # Install Sunlight on your computer
+## Configuration
+We are using C++ 20 because we are using latest functionalities ([optional](https://en.cppreference.com/w/cpp/utility/optional), [filesystem](https://en.cppreference.com/w/cpp/filesystem)...).
+
+### Direct dependencies
+[glm - 0.9.9.8](https://github.com/g-truc/glm)
+[spdlog - v1.11.0](https://github.com/gabime/spdlog)
+[libxml2 - 2.9.3](https://github.com/GNOME/libxml2) :warning We use a modified version of libxml2 available in the [3DUSE binary kit](https://download.gforge.liris.cnrs.fr/meppbin/windows/vs2015/VCITY/kits/VCITY_local_vs2015_64.7z).
+OpenGL
+Glu
+
+More information [here](https://github.com/VCityTeam/Sunlight/issues/5).
+
 ## Linux
 1. [Install OpenGL package](https://doc.ubuntu-fr.org/opengl).
 ``` bash
