@@ -55,6 +55,6 @@ git lfs fetch --all
 
 5. [Download CMake 3.27](https://cmake.org/download/).
 
-6. Open CMake and specify the source code path (Sunlight Folder) and the build binaries path (Sunlight/build).
+6. Open CMake and specify the source code path (Sunlight folder) and the build binaries path (Sunlight/build).
 
 7. Click on configure, Generate then Open Project and you are good to go.
