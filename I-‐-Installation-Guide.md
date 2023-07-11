@@ -17,38 +17,28 @@ In CMake, we will [fetch](https://cmake.org/cmake/help/latest/module/FetchConten
 More information [here](https://github.com/VCityTeam/Sunlight/issues/5).
 
 ## Linux
-1. [Install OpenGL package](https://doc.ubuntu-fr.org/opengl).
+1. [Install OpenGL](https://doc.ubuntu-fr.org/opengl), libXml2 and git LFS package
 ``` bash
-sudo apt-get install freeglut3-dev
+sudo apt-get install freeglut3-dev && sudo apt-get install libxml2-dev && sudo apt-get install git-lfs
 ```
 
-2. Install libXml2 package.
-``` bash
-sudo apt-get install libxml2-dev
-```
-
-3. [Install git LFS](https://dev.to/felipelujan/how-to-install-git-lfs-on-debian-10db)
-``` bash
-sudo apt-get install git-lfs
-```
-
-4. Clone the repository and move to sunlight folder.
+2. Clone the repository and move to sunlight folder.
 ``` bash
 git clone https://github.com/VCityTeam/Sunlight.git
 cd Sunlight
 ```
 
-5. Fetch all cityGML files.
+3. Fetch all cityGML files.
 ``` bash
 git lfs fetch --all
 ```
 
-6. Create a build folder in Sunlight that will contains the build of sunlight.
+4. Create a build folder in Sunlight that will contains the build of sunlight.
 ``` bash
 mkdir build/
 ```
 
-7. Compile Sunlight.
+5. Compile Sunlight.
 ``` bash
 cd build/
 cmake .. && make
